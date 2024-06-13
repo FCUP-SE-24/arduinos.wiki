@@ -26,4 +26,4 @@ A conexão do motor ao Arduino foi feita usando conector e os pinos digitais des
 
 ## Utilização
 
-O código da configuração do Arduino é instalado no próprio Arduino através do Arduino IDE. Depois da instalação da configuração, para o Arduino ficar ativo, basta ligá-lo a uma fonte de energia e este irá correr a configuração automáticamente. Este processo é o primeiro passo para o funcionamento do sistema, ou seja, deve ser realizado antes da ativação dos servidores do Raspberry Pi e Cloud.
+O código da configuração do Arduino é instalado no próprio Arduino através do Arduino IDE. Depois da instalação da configuração, para o Arduino ficar ativo, basta ligá-lo a uma fonte de energia e este irá correr a configuração automáticamente. Este processo é o último passo para o funcionamento do sistema (excluindo a aplicação móvel), ou seja, deve ser realizado após a ativação dos servidores do Raspberry Pi e Cloud.
